@@ -1,3 +1,6 @@
+# NOTE: This is an experimental project, so this file and its passwords are
+# intentionally committed to the repo.
+
 # Azure DevOps Pipeline Configuration
 # This pipeline automatically triggers when changes are pushed to the main branch
 # It builds Docker images and deploys to Azure using FREE tier services
