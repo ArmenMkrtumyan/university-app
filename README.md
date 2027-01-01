@@ -12,10 +12,11 @@ Full-stack application for managing university courses, students, and schedules.
 
 ## Live Deployment (Azure)
 
-The application is deployed and available at:
+The application was deployed to Azure App Service with a CI/CD pipeline in Azure DevOps. The pipeline builds the Docker images, pushes them to Azure Container Registry and deploys the frontend and the API.
 
-- **Frontend**: [https://api-frontend-armen.azurewebsites.net](https://api-frontend-armen.azurewebsites.net)
-- **API Documentation**: [https://api-armen-2025.azurewebsites.net/docs](https://api-armen-2025.azurewebsites.net/docs)
+The live version has been taken down to save hosting costs. You can see it in the [screenshots](#screenshots) or run it locally with the steps below.
+
+Pipeline configuration: [azure-pipelines.yml](azure-pipelines.yml)
 
 ## Quick Start
 
